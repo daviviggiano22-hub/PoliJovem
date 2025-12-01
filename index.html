@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PoliJovem – Educação Política</title>
+
+    <!-- Fonte Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="light">
+
+<!-- HEADER -->
+<header class="site-header">
+    <div class="container header-inner">
+
+        <div class="brand">
+            <img src="img/polijovem.png" alt="Logo" class="logo">
+            <span class="site-name">PoliJovem - Educação do Futuro</span>
+        </div>
+
+        <nav class="nav">
+            <a href="#inicio">Início</a>
+            <a href="#dados">Gráficos</a>
+            <a href="#sobre">Sobre</a>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLScHcNtBqqO7yESZNwSGWVGXibefBZNhQ4zrYCHGJCayn271ww/viewform" 
+     target="_blank">
+     Responder Formulário </a>
+        </nav>
+
+        <button id="darkToggle" class="icon-btn">🌓</button>
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="inicio" class="container hero">
+
+    <div>
+        <h1 class="hero-title">
+            A Política Começa na Sala de Aula: Despertando Cidadãos para um Futuro Ativo
+        </h1>
+
+        <p class="hero-sub">
+            A educação política não é doutrinação. É a liberdade de pensar criticamente e agir ativamente.
+        </p>
+
+        <button id="primaryCta" class="btn cta" data-scroll="dadosReais">Quero ver os dados reais</button>
+    </div>
+
+    <div class="card-visual">
+        <canvas id="miniChart" width="260" height="260"></canvas>
+    </div>
+
+</section>
+
+
+<!-- SEÇÃO DE DADOS E COMPARATIVO -->
+<section id="dados" class="section container">
+
+    <h2 class="section-title">Comparativo de Educação Cívica</h2>
+
+    <div class="two-cols">
+
+        <!-- CARD POSITIVO -->
+        <article class="data-card positive">
+            <h3>✅ Onde há Educação Cívica Estruturada</h3>
+            <p class="card-desc">
+                Ambientes com ensino cívico organizado apresentam participação maior e mais engajada.
+            </p>
+
+            <div class="chart-wrap">
+                <canvas id="chartPositivo"></canvas>
+            </div>
+
+            <ul class="stats-list">
+                <li>Maior intenção de voto: <strong>+23%</strong></li>
+                <li>Participação em projetos comunitários: <strong>+18%</strong></li>
+                <li>Confiança cívica: <strong>+21%</strong></li>
+            </ul>
+        </article>
+
+
+        <!-- CARD NEGATIVO -->
+        <article class="data-card negative">
+            <h3>❓ Onde o Ensino Cívico é Fraco ou Ausente</h3>
+            <p class="card-desc">
+                A falta de conteúdos estruturados leva ao desconhecimento e menor engajamento.
+            </p>
+
+            <ul class="problem-list">
+                <li>Falta de conhecimento básico sobre governo</li>
+                <li>Desigualdade de acesso à informação</li>
+                <li>Baixa confiança nas instituições</li>
+            </ul>
+
+            <div class="icons-row">
+                <span class="icon">⚠️</span>
+                <span class="icon">❓</span>
+                <span class="icon">📉</span>
+            </div>
+        </article>
+
+    </div>
+
+
+    <!-- BLOCO INSPIRADO NO UNICEF -->
+    <div class="unicef-block">
+        <h4>Índice (inspirado em UNICEF, 2022)</h4>
+        <p class="small">
+            "Índice de participação eleitoral e política ativa esperada" — tradução adaptada para o português.
+        </p>
+
+        <div class="chart-full">
+            <canvas id="unicefChart"></canvas>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- CITAÇÃO -->
+<section id="sobre" class="section container quote-section">
+    <blockquote class="floating-quote">
+        <p class="quote">
+            "Pesquisas internacionais mostram que, em lugares onde a escola ensina cidadania e política,
+            jovens têm mais chance de votar, participar de projetos comunitários, discutir ideias e
+            acreditar que podem fazer diferença."
+        </p>
+        <cite>— Adaptação de relatórios internacionais</cite>
+    </blockquote>
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container footer-inner">
+
+        <div>
+            <p>TCC | CEMI do Cruzeiro | PoliJovem</p>
+            <p>
+                Grupo: Carlos Eduardo, Davi Viggiano, Geovana Vida,
+                Lucca Gualberto, João Gabriel, Rafael Foggia, Sara Camargo
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <a href="https://www.unicef.org/innocenti/exploring-civic-education" target="_blank" rel="noopener">
+                Relatório UNICEF (orig.)
+            </a>
+        </div>
+
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
